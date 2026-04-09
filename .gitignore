@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+.DS_Store
+~/.smartwait_tasks.json
